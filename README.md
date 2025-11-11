@@ -178,7 +178,6 @@ Exception Handling	NO_DATA_FOUND and OTHERS
 Output Display	DBMS_OUTPUT.PUT_LINE statements
 Return Control Flow	Early exit using RETURN
 🧑‍💻 Author & Tools
-----
 
 Author: Akimana Janviere
 
