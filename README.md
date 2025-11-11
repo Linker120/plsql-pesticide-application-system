@@ -6,11 +6,11 @@ In modern agriculture, monitoring crop health is essential for maximizing yield 
 This PL/SQL project simulates an agriculture management system where farmers' data—including farm name, crop health, and recorded crop diseases—are stored and analyzed.
 A stored procedure, pesticide_application_test, is used to determine whether a farmer’s crops are eligible for pesticide application based on:
 
-Crop age (days since planting)
+1.Crop age (days since planting)
 
-Current crop health status
+2.Current crop health status
 
-Presence of any crop diseases
+3.Presence of any crop diseases
 
 This helps demonstrate decision-making logic and data organization using PL/SQL Collections and Records.
 
@@ -21,35 +21,35 @@ It models an agricultural system that analyzes the health of farmers' crops and 
 
 🎯 Objectives
 
-To demonstrate PL/SQL Collections (Nested Table) for storing multiple disease names.
+a.To demonstrate PL/SQL Collections (Nested Table) for storing multiple disease names.
 
-To use Records (%ROWTYPE) for handling data fetched from a table.
+b.To use Records (%ROWTYPE) for handling data fetched from a table.
 
-To apply Conditional Statements (IF, RETURN) and Loops for data analysis.
+c.To apply Conditional Statements (IF, RETURN) and Loops for data analysis.
 
-To show meaningful output using DBMS_OUTPUT.PUT_LINE.
+d.To show meaningful output using DBMS_OUTPUT.PUT_LINE.
 
-To simulate real-world agricultural decision-making in PL/SQL.
+e.To simulate real-world agricultural decision-making in PL/SQL.
 
 🧩 Key Features
 
-User-Defined Collection Type:
+*User-Defined Collection Type:
 
 crop_diseases type created to store multiple disease names per farmer.
 
-Nested Table in Database:
+*Nested Table in Database:
 
 farmers table includes a nested collection column (diseases).
 
-Realistic Sample Data:
+*Realistic Sample Data:
 
 Farmers with various health conditions and diseases.
 
-Decision Procedure:
+*Decision Procedure:
 
 pesticide_application_test checks crop age, health, and diseases.
 
-Error Handling:
+*Error Handling:
 
 Handles missing farmers and unexpected runtime errors gracefully.
 
