@@ -168,6 +168,7 @@ END;
 
 
 🧠 Concepts Demonstrated
+---
 PL/SQL Concept	Example in Code
 Nested Table Collection	crop_diseases type used in farmers table
 Record Type	each_farmer declared as farmers%ROWTYPE
@@ -177,18 +178,23 @@ Exception Handling	NO_DATA_FOUND and OTHERS
 Output Display	DBMS_OUTPUT.PUT_LINE statements
 Return Control Flow	Early exit using RETURN
 🧑‍💻 Author & Tools
+----
 
 Author: Akimana Janviere
-Language: Oracle PL/SQL
+
+Language: Oracle PL/SQL 
+
 Database: Oracle Database 19c / 21c
+
 Tools Used: Oracle SQL Developer / SQL*Plus
 
 💡 Future Enhancements
+-----
 
-Add GOTO statements to jump to specific code sections for advanced control flow.
+1.  Add GOTO statements to jump to specific code sections for advanced control flow.
 
-Integrate a trigger to automatically log pesticide approval decisions.
+2.  Integrate a trigger to automatically log pesticide approval decisions.
 
-Use cursors to evaluate all farmers in bulk.
+3.  Use cursors to evaluate all farmers in bulk.
 
-Extend system with a disease severity table for deeper decision-making.
+4.  Extend system with a disease severity table for deeper decision-making.
