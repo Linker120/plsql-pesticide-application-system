@@ -167,37 +167,6 @@ END;
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fc791f2a-9aab-480b-835c-b52f89981d1f" />
 
 
-Case 2 – Crop Old Enough but Health is Poor
-
-Input:
-
-BEGIN
-    pesticide_application_test(4, 40);
-END;
-/
-
-
-Output:
-
-Riverbend Crops - crops have diseases, health is poor
-Crop Diseases:
- - mildew
- - root_rot
-
-Case 3 – Crop Healthy and Mature
-
-Input:
-
-BEGIN
-    pesticide_application_test(1, 45);
-END;
-/
-
-
-Output:
-
-Green Valley Farm - approved for pesticide application
-
 🧠 Concepts Demonstrated
 PL/SQL Concept	Example in Code
 Nested Table Collection	crop_diseases type used in farmers table
